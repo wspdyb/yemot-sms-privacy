@@ -355,7 +355,7 @@
 
             <div class="card">
                 <h2 class="card-title">📡 2. פירוט הרשאות רגישות והשימוש בהן</h2>
-                <p>כדי לספק את השירותים הנדרשים כגון תיאום הודעות SMS, קבלת קודי אימות, וביצוע שיחות טלפוניות בחיבור SIP, האפליקציה נדרשת להשתמש במספר הרשאות רגישות. להלן פירוט מדויק של אופן השימוש בהן:</p>
+                <p>כדי לספק את השירותים הנדרשים, האפליקציה נדרשת להשתמש במספר הרשאות. להלן פירוט מדויק של אופן השימוש בהן:</p>
                 
                 <table>
                     <thead>
@@ -366,16 +366,6 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
-                            <td><strong>קריאה וקבלה של SMS</strong><br><small>READ_SMS, RECEIVE_SMS</small></td>
-                            <td><span class="badge badge-danger">גבוהה</span></td>
-                            <td>משמשת אך ורק לצורך ניטור הודעות SMS נכנסות, זיהוי קודי אימות של מערכות ימות המשיח, ביצוע מענה אוטומטי, או שליחת העתק קוד (בהתאם להגדרות שהגדרת באופן יזום). המידע מעובד מקומית במכשיר.</td>
-                        </tr>
-                        <tr>
-                            <td><strong>הקלטת שמע</strong><br><small>RECORD_AUDIO</small></td>
-                            <td><span class="badge badge-danger">גבוהה</span></td>
-                            <td>נדרשת אך ורק לצורך ביצוע וקבלת שיחות טלפוניות מבוססות רשת (SIP/VoIP) ישירות אל מערכת ימות המשיח או קו ה-IVR שלך. שום מידע קולי לא נשמר או מוקלט מחוץ לשיחה הפעילה.</td>
-                        </tr>
                         <tr>
                             <td><strong>קריאת אנשי קשר</strong><br><small>READ_CONTACTS</small></td>
                             <td><span class="badge badge-info">בינונית</span></td>
@@ -433,7 +423,7 @@
 
             <div class="card">
                 <h2 class="card-title">📡 2. Sensitive Permissions &amp; Usage Disclosures</h2>
-                <p>To provide core services such as SMS synchronization, verification code detection, and network SIP phone calls, the Application requires several sensitive permissions. Below is a detailed breakdown of how they are utilized:</p>
+                <p>To provide core services, the Application requires several permissions. Below is a detailed breakdown of how they are utilized:</p>
                 
                 <table>
                     <thead>
@@ -444,16 +434,6 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
-                            <td><strong>Read &amp; Receive SMS</strong><br><small>READ_SMS, RECEIVE_SMS</small></td>
-                            <td><span class="badge badge-danger">High</span></td>
-                            <td>Used solely to monitor incoming SMS messages, identify verification codes for your Yemot HaMashiach systems, automate responses, or trigger alarms/copies (as configured by you). Processed entirely locally on the device.</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Record Audio</strong><br><small>RECORD_AUDIO</small></td>
-                            <td><span class="badge badge-danger">High</span></td>
-                            <td>Required strictly to place and receive network telephone calls (SIP/VoIP) directly to your Yemot HaMashiach IVR systems. No voice or call data is recorded or stored.</td>
-                        </tr>
                         <tr>
                             <td><strong>Read Contacts</strong><br><small>READ_CONTACTS</small></td>
                             <td><span class="badge badge-info">Medium</span></td>
